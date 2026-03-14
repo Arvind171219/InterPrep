@@ -1,0 +1,11 @@
+faster-whisper
+easyocr
+pytesseract
+opencv-python
+mss
+PyQt6
+sounddevice
+numpy
+onnxruntime
+requests
+ollama

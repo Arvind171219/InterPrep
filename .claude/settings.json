@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \":*)",
+      "Bash(python -c \"from PyQt6.QtWidgets import QApplication; print\\(''ok''\\)\")",
+      "Read(//c/Users/arvin/Desktop/InterPrep/**)",
+      "Bash(python /tmp/test_native.py)",
+      "Bash(python \"c:/tmp/test_native.py\")",
+      "Bash(python c:/Users/arvin/Desktop/InterPrep/test_native.py)",
+      "Bash(\"c:/Program Files/Python313/python.exe\" \"c:/Users/arvin/Desktop/InterPrep/test_native.py\")",
+      "Read(//c/Program Files/Python313/**)",
+      "Bash(python test_native.py)",
+      "Bash(python -u test_native.py)",
+      "Bash(python -c \"import pyaudiowpatch; print\\(''pyaudiowpatch available''\\)\")",
+      "Bash(pip install:*)"
+    ]
+  }
+}
